@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+ 
+  <body>
+    <p>IDGS904</p>
+    <div>
+      {{ saludo }}
+ 
+      <div>La suma de 2 y 2 es {{ 2 + 2 }}</div>
+      <div>El doble de 3 es {{ duplicaNumero(3) }}</div>
+ 
+      <h2>Datos de la Pelicula</h2>
+      <div>
+        {{ pelicula.titulo }}
+      </div>
+      <div>
+        {{ pelicula.fechaLanzamiento }}
+      </div>
+      <div>
+        {{ pelicula.precio }}
+      </div>
+    </div>
+  </body>
+</html>
+<router-outlet />
